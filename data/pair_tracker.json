@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-27T18:47:38+08:00",
-  "as_of": "2026-11-27",
+  "generated_at": "2026-11-30T18:47:38+08:00",
+  "as_of": "2026-11-30",
   "definition": "兩個指定分點在同一股票、同一交易日皆由零推估庫存轉為正庫存；同股同日彙整，觸發後永久保留追蹤。",
   "pairs": [
     {
@@ -64,7 +64,7 @@
     {
       "stock_code": "7960",
       "stock_name": "亞昕科技",
-      "latest_price": 124.0,
+      "latest_price": 124.5,
       "pairs": [
         {
           "pair_id": "6480-9872",
@@ -113,10 +113,10 @@
               "total_lots": 12.33
             }
           ],
-          "latest_price": 124.0,
-          "as_of": "2026-11-27",
+          "latest_price": 124.5,
+          "as_of": "2026-11-30",
           "total_lots": 12.33,
-          "market_value_wan": 152.89,
+          "market_value_wan": 153.51,
           "current_state": "持有"
         }
       ]
@@ -124,7 +124,7 @@
     {
       "stock_code": "6750",
       "stock_name": "泰創工程",
-      "latest_price": 52.0,
+      "latest_price": 52.8,
       "pairs": [
         {
           "pair_id": "6480-9216",
@@ -167,10 +167,10 @@
               "total_lots": 5.0
             }
           ],
-          "latest_price": 52.0,
-          "as_of": "2026-11-27",
+          "latest_price": 52.8,
+          "as_of": "2026-11-30",
           "total_lots": 5.0,
-          "market_value_wan": 26.0,
+          "market_value_wan": 26.4,
           "current_state": "持有"
         }
       ]
@@ -178,7 +178,7 @@
     {
       "stock_code": "7951",
       "stock_name": "大易橙",
-      "latest_price": 385.5,
+      "latest_price": 400.0,
       "pairs": [
         {
           "pair_id": "6480-9872",
@@ -263,10 +263,10 @@
               "total_lots": 2.0
             }
           ],
-          "latest_price": 385.5,
-          "as_of": "2026-11-27",
+          "latest_price": 400.0,
+          "as_of": "2026-11-30",
           "total_lots": 2.0,
-          "market_value_wan": 77.1,
+          "market_value_wan": 80.0,
           "current_state": "持有"
         },
         {
@@ -328,10 +328,10 @@
               "total_lots": 3.1
             }
           ],
-          "latest_price": 385.5,
-          "as_of": "2026-11-27",
+          "latest_price": 400.0,
+          "as_of": "2026-11-30",
           "total_lots": 3.1,
-          "market_value_wan": 119.5,
+          "market_value_wan": 124.0,
           "current_state": "持有"
         }
       ]
@@ -339,7 +339,7 @@
     {
       "stock_code": "5246",
       "stock_name": "勵威",
-      "latest_price": 88.0,
+      "latest_price": 92.2,
       "pairs": [
         {
           "pair_id": "9203-9B2i",
@@ -430,10 +430,10 @@
               "total_lots": 4.0
             }
           ],
-          "latest_price": 88.0,
-          "as_of": "2026-11-27",
+          "latest_price": 92.2,
+          "as_of": "2026-11-30",
           "total_lots": 4.0,
-          "market_value_wan": 35.2,
+          "market_value_wan": 36.88,
           "current_state": "持有"
         }
       ]
@@ -441,7 +441,7 @@
     {
       "stock_code": "7924",
       "stock_name": "TLC-KY",
-      "latest_price": 320.5,
+      "latest_price": 345.0,
       "pairs": [
         {
           "pair_id": "9203-9B2i",
@@ -520,10 +520,10 @@
               "total_lots": 21.0
             }
           ],
-          "latest_price": 320.5,
-          "as_of": "2026-11-27",
+          "latest_price": 345.0,
+          "as_of": "2026-11-30",
           "total_lots": 21.0,
-          "market_value_wan": 673.05,
+          "market_value_wan": 724.5,
           "current_state": "持有"
         }
       ]
@@ -531,7 +531,7 @@
     {
       "stock_code": "7942",
       "stock_name": "東佑達",
-      "latest_price": 368.0,
+      "latest_price": 391.0,
       "pairs": [
         {
           "pair_id": "6480-9216",
@@ -706,10 +706,10 @@
               "total_lots": 0.87
             }
           ],
-          "latest_price": 368.0,
-          "as_of": "2026-11-27",
+          "latest_price": 391.0,
+          "as_of": "2026-11-30",
           "total_lots": 0.87,
-          "market_value_wan": 31.87,
+          "market_value_wan": 33.86,
           "current_state": "持有"
         }
       ]
@@ -717,7 +717,7 @@
     {
       "stock_code": "7947",
       "stock_name": "補丁科",
-      "latest_price": 315.0,
+      "latest_price": 347.0,
       "pairs": [
         {
           "pair_id": "9203-9B2i",
@@ -748,8 +748,8 @@
               "total_lots": 0.0
             }
           ],
-          "latest_price": 315.0,
-          "as_of": "2026-11-27",
+          "latest_price": 347.0,
+          "as_of": "2026-11-30",
           "total_lots": 0.0,
           "market_value_wan": 0.0,
           "current_state": "出清"
@@ -893,7 +893,7 @@
             }
           ],
           "latest_price": 199.0,
-          "as_of": "2026-11-27",
+          "as_of": "2026-11-30",
           "total_lots": 66.0,
           "market_value_wan": 1313.4,
           "current_state": "持有"
@@ -903,7 +903,7 @@
     {
       "stock_code": "7686",
       "stock_name": "捷立康",
-      "latest_price": 658.0,
+      "latest_price": 715.0,
       "pairs": [
         {
           "pair_id": "6480-9203",
@@ -1036,10 +1036,10 @@
               "total_lots": 6.4
             }
           ],
-          "latest_price": 658.0,
-          "as_of": "2026-11-27",
+          "latest_price": 715.0,
+          "as_of": "2026-11-30",
           "total_lots": 6.4,
-          "market_value_wan": 421.12,
+          "market_value_wan": 457.6,
           "current_state": "持有"
         },
         {
@@ -1119,10 +1119,10 @@
               "total_lots": 6.1
             }
           ],
-          "latest_price": 658.0,
-          "as_of": "2026-11-27",
+          "latest_price": 715.0,
+          "as_of": "2026-11-30",
           "total_lots": 6.1,
-          "market_value_wan": 401.38,
+          "market_value_wan": 436.15,
           "current_state": "持有"
         },
         {
@@ -1344,12 +1344,18 @@
               "action": "減碼",
               "change_lots": -1.0,
               "total_lots": 71.18
+            },
+            {
+              "date": "2026-11-30",
+              "action": "減碼",
+              "change_lots": -2.0,
+              "total_lots": 69.18
             }
           ],
-          "latest_price": 658.0,
-          "as_of": "2026-11-27",
-          "total_lots": 71.18,
-          "market_value_wan": 4683.51,
+          "latest_price": 715.0,
+          "as_of": "2026-11-30",
+          "total_lots": 69.18,
+          "market_value_wan": 4946.37,
           "current_state": "持有"
         },
         {
@@ -1471,10 +1477,10 @@
               "total_lots": 0.3
             }
           ],
-          "latest_price": 658.0,
-          "as_of": "2026-11-27",
+          "latest_price": 715.0,
+          "as_of": "2026-11-30",
           "total_lots": 0.3,
-          "market_value_wan": 19.74,
+          "market_value_wan": 21.45,
           "current_state": "持有"
         }
       ]
@@ -1482,7 +1488,7 @@
     {
       "stock_code": "7932",
       "stock_name": "昱鐳應材",
-      "latest_price": 160.0,
+      "latest_price": 170.0,
       "pairs": [
         {
           "pair_id": "6480-9216",
@@ -1747,10 +1753,10 @@
               "total_lots": 36.79
             }
           ],
-          "latest_price": 160.0,
-          "as_of": "2026-11-27",
+          "latest_price": 170.0,
+          "as_of": "2026-11-30",
           "total_lots": 36.79,
-          "market_value_wan": 588.69,
+          "market_value_wan": 625.48,
           "current_state": "持有"
         }
       ]
@@ -1758,7 +1764,7 @@
     {
       "stock_code": "7917",
       "stock_name": "源傑科技",
-      "latest_price": 212.0,
+      "latest_price": 250.0,
       "pairs": [
         {
           "pair_id": "6480-9203",
@@ -1927,10 +1933,10 @@
               "total_lots": 9.1
             }
           ],
-          "latest_price": 212.0,
-          "as_of": "2026-11-27",
+          "latest_price": 250.0,
+          "as_of": "2026-11-30",
           "total_lots": 9.1,
-          "market_value_wan": 192.92,
+          "market_value_wan": 227.5,
           "current_state": "持有"
         },
         {
@@ -2166,10 +2172,10 @@
               "total_lots": 9.43
             }
           ],
-          "latest_price": 212.0,
-          "as_of": "2026-11-27",
+          "latest_price": 250.0,
+          "as_of": "2026-11-30",
           "total_lots": 9.43,
-          "market_value_wan": 199.85,
+          "market_value_wan": 235.68,
           "current_state": "持有"
         },
         {
@@ -2219,10 +2225,10 @@
               "total_lots": 0.01
             }
           ],
-          "latest_price": 212.0,
-          "as_of": "2026-11-27",
+          "latest_price": 250.0,
+          "as_of": "2026-11-30",
           "total_lots": 0.01,
-          "market_value_wan": 0.21,
+          "market_value_wan": 0.25,
           "current_state": "持有"
         },
         {
@@ -2380,10 +2386,10 @@
               "total_lots": 403.03
             }
           ],
-          "latest_price": 212.0,
-          "as_of": "2026-11-27",
+          "latest_price": 250.0,
+          "as_of": "2026-11-30",
           "total_lots": 403.03,
-          "market_value_wan": 8544.24,
+          "market_value_wan": 10075.75,
           "current_state": "持有"
         },
         {
@@ -2553,10 +2559,10 @@
               "total_lots": 9.11
             }
           ],
-          "latest_price": 212.0,
-          "as_of": "2026-11-27",
+          "latest_price": 250.0,
+          "as_of": "2026-11-30",
           "total_lots": 9.11,
-          "market_value_wan": 193.13,
+          "market_value_wan": 227.75,
           "current_state": "持有"
         }
       ]
@@ -2608,7 +2614,7 @@
             }
           ],
           "latest_price": 10.25,
-          "as_of": "2026-11-27",
+          "as_of": "2026-11-30",
           "total_lots": 7.0,
           "market_value_wan": 7.17,
           "current_state": "持有"
@@ -2618,7 +2624,7 @@
     {
       "stock_code": "7930",
       "stock_name": "威世波",
-      "latest_price": 131.5,
+      "latest_price": 135.5,
       "pairs": [
         {
           "pair_id": "6480-9872",
@@ -2751,8 +2757,8 @@
               "total_lots": 0.0
             }
           ],
-          "latest_price": 131.5,
-          "as_of": "2026-11-27",
+          "latest_price": 135.5,
+          "as_of": "2026-11-30",
           "total_lots": 0.0,
           "market_value_wan": 0.0,
           "current_state": "出清"
@@ -2900,10 +2906,10 @@
               "total_lots": 3.6
             }
           ],
-          "latest_price": 131.5,
-          "as_of": "2026-11-27",
+          "latest_price": 135.5,
+          "as_of": "2026-11-30",
           "total_lots": 3.6,
-          "market_value_wan": 47.34,
+          "market_value_wan": 48.78,
           "current_state": "持有"
         }
       ]
@@ -2911,7 +2917,7 @@
     {
       "stock_code": "6696",
       "stock_name": "仁新*",
-      "latest_price": 106.0,
+      "latest_price": 119.0,
       "pairs": [
         {
           "pair_id": "6480-9203",
@@ -3438,12 +3444,18 @@
               "action": "加碼",
               "change_lots": 3.99,
               "total_lots": 614.51
+            },
+            {
+              "date": "2026-11-30",
+              "action": "加碼",
+              "change_lots": 3.0,
+              "total_lots": 617.51
             }
           ],
-          "latest_price": 106.0,
-          "as_of": "2026-11-27",
-          "total_lots": 614.51,
-          "market_value_wan": 6513.86,
+          "latest_price": 119.0,
+          "as_of": "2026-11-30",
+          "total_lots": 617.51,
+          "market_value_wan": 7348.43,
           "current_state": "持有"
         }
       ]
@@ -3451,7 +3463,7 @@
     {
       "stock_code": "7929",
       "stock_name": "碩通",
-      "latest_price": 210.0,
+      "latest_price": 235.0,
       "pairs": [
         {
           "pair_id": "6480-9203",
@@ -3744,12 +3756,18 @@
               "action": "加碼",
               "change_lots": 0.0,
               "total_lots": 76.0
+            },
+            {
+              "date": "2026-11-30",
+              "action": "加碼",
+              "change_lots": 0.04,
+              "total_lots": 76.05
             }
           ],
-          "latest_price": 210.0,
-          "as_of": "2026-11-27",
-          "total_lots": 76.0,
-          "market_value_wan": 1596.02,
+          "latest_price": 235.0,
+          "as_of": "2026-11-30",
+          "total_lots": 76.05,
+          "market_value_wan": 1787.06,
           "current_state": "持有"
         },
         {
@@ -3955,10 +3973,10 @@
               "total_lots": 0.1
             }
           ],
-          "latest_price": 210.0,
-          "as_of": "2026-11-27",
+          "latest_price": 235.0,
+          "as_of": "2026-11-30",
           "total_lots": 0.1,
-          "market_value_wan": 2.1,
+          "market_value_wan": 2.35,
           "current_state": "持有"
         }
       ]
@@ -3966,7 +3984,7 @@
     {
       "stock_code": "7928",
       "stock_name": "合聖科技*",
-      "latest_price": 206.0,
+      "latest_price": 209.5,
       "pairs": [
         {
           "pair_id": "6480-9872",
@@ -4069,10 +4087,10 @@
               "total_lots": 17.3
             }
           ],
-          "latest_price": 206.0,
-          "as_of": "2026-11-27",
+          "latest_price": 209.5,
+          "as_of": "2026-11-30",
           "total_lots": 17.3,
-          "market_value_wan": 356.38,
+          "market_value_wan": 362.44,
           "current_state": "持有"
         }
       ]
@@ -4080,7 +4098,7 @@
     {
       "stock_code": "7926",
       "stock_name": "中華立鼎",
-      "latest_price": 354.5,
+      "latest_price": 375.0,
       "pairs": [
         {
           "pair_id": "6480-9203",
@@ -4255,10 +4273,10 @@
               "total_lots": 4.24
             }
           ],
-          "latest_price": 354.5,
-          "as_of": "2026-11-27",
+          "latest_price": 375.0,
+          "as_of": "2026-11-30",
           "total_lots": 4.24,
-          "market_value_wan": 150.31,
+          "market_value_wan": 159.0,
           "current_state": "持有"
         }
       ]
@@ -4266,7 +4284,7 @@
     {
       "stock_code": "7873",
       "stock_name": "瑞峰",
-      "latest_price": 82.1,
+      "latest_price": 85.9,
       "pairs": [
         {
           "pair_id": "6480-9203",
@@ -4387,10 +4405,10 @@
               "total_lots": 29.0
             }
           ],
-          "latest_price": 82.1,
-          "as_of": "2026-11-27",
+          "latest_price": 85.9,
+          "as_of": "2026-11-30",
           "total_lots": 29.0,
-          "market_value_wan": 238.09,
+          "market_value_wan": 249.11,
           "current_state": "持有"
         },
         {
@@ -4596,10 +4614,10 @@
               "total_lots": 11.35
             }
           ],
-          "latest_price": 82.1,
-          "as_of": "2026-11-27",
+          "latest_price": 85.9,
+          "as_of": "2026-11-30",
           "total_lots": 11.35,
-          "market_value_wan": 93.18,
+          "market_value_wan": 97.5,
           "current_state": "持有"
         }
       ]
@@ -4607,7 +4625,7 @@
     {
       "stock_code": "7920",
       "stock_name": "瀚陽*",
-      "latest_price": 6.27,
+      "latest_price": 6.03,
       "pairs": [
         {
           "pair_id": "6480-9B2i",
@@ -4704,10 +4722,10 @@
               "total_lots": 18.0
             }
           ],
-          "latest_price": 6.27,
-          "as_of": "2026-11-27",
+          "latest_price": 6.03,
+          "as_of": "2026-11-30",
           "total_lots": 18.0,
-          "market_value_wan": 11.29,
+          "market_value_wan": 10.85,
           "current_state": "持有"
         }
       ]
@@ -4715,7 +4733,7 @@
     {
       "stock_code": "7784",
       "stock_name": "安邦生技*",
-      "latest_price": 9.2,
+      "latest_price": 9.0,
       "pairs": [
         {
           "pair_id": "6480-9B2i",
@@ -4884,8 +4902,8 @@
               "total_lots": 0.0
             }
           ],
-          "latest_price": 9.2,
-          "as_of": "2026-11-27",
+          "latest_price": 9.0,
+          "as_of": "2026-11-30",
           "total_lots": 0.0,
           "market_value_wan": 0.0,
           "current_state": "出清"
@@ -4895,7 +4913,7 @@
     {
       "stock_code": "7915",
       "stock_name": "廌家",
-      "latest_price": 216.5,
+      "latest_price": 258.5,
       "pairs": [
         {
           "pair_id": "6480-9203",
@@ -4950,10 +4968,10 @@
               "total_lots": 8.6
             }
           ],
-          "latest_price": 216.5,
-          "as_of": "2026-11-27",
+          "latest_price": 258.5,
+          "as_of": "2026-11-30",
           "total_lots": 8.6,
-          "market_value_wan": 186.19,
+          "market_value_wan": 222.31,
           "current_state": "持有"
         }
       ]
@@ -4961,7 +4979,7 @@
     {
       "stock_code": "7912",
       "stock_name": "新聿科",
-      "latest_price": 178.0,
+      "latest_price": 186.5,
       "pairs": [
         {
           "pair_id": "6480-9B2i",
@@ -5028,10 +5046,10 @@
               "total_lots": 2.02
             }
           ],
-          "latest_price": 178.0,
-          "as_of": "2026-11-27",
+          "latest_price": 186.5,
+          "as_of": "2026-11-30",
           "total_lots": 2.02,
-          "market_value_wan": 36.03,
+          "market_value_wan": 37.75,
           "current_state": "持有"
         }
       ]
@@ -5039,7 +5057,7 @@
     {
       "stock_code": "7907",
       "stock_name": "錸恩帕斯",
-      "latest_price": 196.0,
+      "latest_price": 200.5,
       "pairs": [
         {
           "pair_id": "6480-9B2i",
@@ -5088,10 +5106,10 @@
               "total_lots": 0.31
             }
           ],
-          "latest_price": 196.0,
-          "as_of": "2026-11-27",
+          "latest_price": 200.5,
+          "as_of": "2026-11-30",
           "total_lots": 0.31,
-          "market_value_wan": 6.02,
+          "market_value_wan": 6.16,
           "current_state": "持有"
         }
       ]
@@ -5099,7 +5117,7 @@
     {
       "stock_code": "7909",
       "stock_name": "鈺祥",
-      "latest_price": 328.5,
+      "latest_price": 401.5,
       "pairs": [
         {
           "pair_id": "6480-9203",
@@ -5472,10 +5490,10 @@
               "total_lots": 21.2
             }
           ],
-          "latest_price": 328.5,
-          "as_of": "2026-11-27",
+          "latest_price": 401.5,
+          "as_of": "2026-11-30",
           "total_lots": 21.2,
-          "market_value_wan": 696.42,
+          "market_value_wan": 851.18,
           "current_state": "持有"
         },
         {
@@ -5705,10 +5723,10 @@
               "total_lots": 21.43
             }
           ],
-          "latest_price": 328.5,
-          "as_of": "2026-11-27",
+          "latest_price": 401.5,
+          "as_of": "2026-11-30",
           "total_lots": 21.43,
-          "market_value_wan": 703.98,
+          "market_value_wan": 860.41,
           "current_state": "持有"
         },
         {
@@ -6028,10 +6046,10 @@
               "total_lots": 0.23
             }
           ],
-          "latest_price": 328.5,
-          "as_of": "2026-11-27",
+          "latest_price": 401.5,
+          "as_of": "2026-11-30",
           "total_lots": 0.23,
-          "market_value_wan": 7.56,
+          "market_value_wan": 9.23,
           "current_state": "持有"
         }
       ]
@@ -6293,7 +6311,7 @@
             }
           ],
           "latest_price": 406.0,
-          "as_of": "2026-11-27",
+          "as_of": "2026-11-30",
           "total_lots": 18.67,
           "market_value_wan": 758.0,
           "current_state": "持有"
@@ -6303,7 +6321,7 @@
     {
       "stock_code": "7899",
       "stock_name": "景美",
-      "latest_price": 228.5,
+      "latest_price": 239.0,
       "pairs": [
         {
           "pair_id": "6480-9203",
@@ -6652,10 +6670,10 @@
               "total_lots": 15.92
             }
           ],
-          "latest_price": 228.5,
-          "as_of": "2026-11-27",
+          "latest_price": 239.0,
+          "as_of": "2026-11-30",
           "total_lots": 15.92,
-          "market_value_wan": 363.79,
+          "market_value_wan": 380.51,
           "current_state": "持有"
         }
       ]
@@ -6663,7 +6681,7 @@
     {
       "stock_code": "7763",
       "stock_name": "崇舜",
-      "latest_price": 126.0,
+      "latest_price": 129.0,
       "pairs": [
         {
           "pair_id": "6480-9872",
@@ -6940,10 +6958,10 @@
               "total_lots": 10.68
             }
           ],
-          "latest_price": 126.0,
-          "as_of": "2026-11-27",
+          "latest_price": 129.0,
+          "as_of": "2026-11-30",
           "total_lots": 10.68,
-          "market_value_wan": 134.59,
+          "market_value_wan": 137.8,
           "current_state": "持有"
         }
       ]
@@ -6951,7 +6969,7 @@
     {
       "stock_code": "7902",
       "stock_name": "宇越生醫*",
-      "latest_price": 26.3,
+      "latest_price": 27.0,
       "pairs": [
         {
           "pair_id": "6480-9872",
@@ -7390,10 +7408,10 @@
               "total_lots": 98.0
             }
           ],
-          "latest_price": 26.3,
-          "as_of": "2026-11-27",
+          "latest_price": 27.0,
+          "as_of": "2026-11-30",
           "total_lots": 98.0,
-          "market_value_wan": 257.74,
+          "market_value_wan": 264.6,
           "current_state": "持有"
         }
       ]
@@ -7401,7 +7419,7 @@
     {
       "stock_code": "7892",
       "stock_name": "元鈦科",
-      "latest_price": 309.5,
+      "latest_price": 332.5,
       "pairs": [
         {
           "pair_id": "6480-9872",
@@ -8354,12 +8372,18 @@
               "action": "加碼",
               "change_lots": 0.03,
               "total_lots": 202.93
+            },
+            {
+              "date": "2026-11-30",
+              "action": "加碼",
+              "change_lots": 0.01,
+              "total_lots": 202.94
             }
           ],
-          "latest_price": 309.5,
-          "as_of": "2026-11-27",
-          "total_lots": 202.93,
-          "market_value_wan": 6280.53,
+          "latest_price": 332.5,
+          "as_of": "2026-11-30",
+          "total_lots": 202.94,
+          "market_value_wan": 6747.76,
           "current_state": "持有"
         }
       ]
@@ -8367,7 +8391,7 @@
     {
       "stock_code": "7878",
       "stock_name": "藥祇",
-      "latest_price": 92.8,
+      "latest_price": 94.3,
       "pairs": [
         {
           "pair_id": "6480-9203",
@@ -8884,16 +8908,52 @@
               "total_lots": 9.0
             }
           ],
-          "latest_price": 92.8,
-          "as_of": "2026-11-27",
+          "latest_price": 94.3,
+          "as_of": "2026-11-30",
           "total_lots": 9.0,
-          "market_value_wan": 83.52,
+          "market_value_wan": 84.87,
           "current_state": "持有"
         }
       ]
     }
   ],
   "alerts": [
+    {
+      "date": "2026-11-30",
+      "action": "加碼",
+      "change_lots": 0.04,
+      "total_lots": 76.05,
+      "pair_id": "6480-9203",
+      "stock_code": "7929",
+      "stock_name": "碩通"
+    },
+    {
+      "date": "2026-11-30",
+      "action": "加碼",
+      "change_lots": 0.01,
+      "total_lots": 202.94,
+      "pair_id": "6480-9872",
+      "stock_code": "7892",
+      "stock_name": "元鈦科"
+    },
+    {
+      "date": "2026-11-30",
+      "action": "減碼",
+      "change_lots": -2.0,
+      "total_lots": 69.18,
+      "pair_id": "6480-9216",
+      "stock_code": "7686",
+      "stock_name": "捷立康"
+    },
+    {
+      "date": "2026-11-30",
+      "action": "加碼",
+      "change_lots": 3.0,
+      "total_lots": 617.51,
+      "pair_id": "6480-9203",
+      "stock_code": "6696",
+      "stock_name": "仁新*"
+    },
     {
       "date": "2026-11-27",
       "action": "加碼",
@@ -9757,42 +9817,6 @@
       "pair_id": "6480-9872",
       "stock_code": "7892",
       "stock_name": "元鈦科"
-    },
-    {
-      "date": "2026-11-11",
-      "action": "加碼",
-      "change_lots": 2.0,
-      "total_lots": 9.1,
-      "pair_id": "6480-9203",
-      "stock_code": "7686",
-      "stock_name": "捷立康"
-    },
-    {
-      "date": "2026-11-11",
-      "action": "減碼",
-      "change_lots": -5.97,
-      "total_lots": 63.34,
-      "pair_id": "6480-9216",
-      "stock_code": "7686",
-      "stock_name": "捷立康"
-    },
-    {
-      "date": "2026-11-11",
-      "action": "加碼",
-      "change_lots": 2.0,
-      "total_lots": 3.0,
-      "pair_id": "9203-9B2i",
-      "stock_code": "7686",
-      "stock_name": "捷立康"
-    },
-    {
-      "date": "2026-11-11",
-      "action": "減碼",
-      "change_lots": -28.0,
-      "total_lots": 582.8,
-      "pair_id": "6480-9203",
-      "stock_code": "6696",
-      "stock_name": "仁新*"
     }
   ]
 }
